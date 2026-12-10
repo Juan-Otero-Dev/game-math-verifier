@@ -1,0 +1,59 @@
+{
+  "name": "Sample Sevens, fair build",
+  "par_sheet": {
+    "reels": [
+      "7 BL BL BAR BL BL CH BL BL CH BL BL CH BL BAR BL BAR BL CH BL CH BL CH BL BAR BL CH BL CH BL CH BL",
+      "7 BL BL BAR BL BL CH BL BL CH BL BL BAR BL BL BAR BL BL CH BL BL CH BL BL BAR BL BL CH BL BL CH BL",
+      "7 BL BL BL BAR BL BL BL CH BL BL BL BAR BL BL BL BAR BL BL BL CH BL BL BAR BL BL CH BL BL CH BL BL"
+    ]
+  },
+  "device": {
+    "reels": [
+      "7 BL BL BAR BL BL CH BL BL CH BL BL CH BL BAR BL BAR BL CH BL CH BL CH BL BAR BL CH BL CH BL CH BL",
+      "7 BL BL BAR BL BL CH BL BL CH BL BL BAR BL BL BAR BL BL CH BL BL CH BL BL BAR BL BL CH BL BL CH BL",
+      "7 BL BL BL BAR BL BL BL CH BL BL BL BAR BL BL BL BAR BL BL BL CH BL BL BAR BL BL CH BL BL CH BL BL"
+    ]
+  },
+  "paytable": [
+    {
+      "line": [
+        "7",
+        "7",
+        "7"
+      ],
+      "pays": 300
+    },
+    {
+      "line": [
+        "BAR",
+        "BAR",
+        "BAR"
+      ],
+      "pays": 60
+    },
+    {
+      "line": [
+        "CH",
+        "CH",
+        "CH"
+      ],
+      "pays": 20
+    },
+    {
+      "line": [
+        "CH",
+        "CH",
+        "*"
+      ],
+      "pays": 5
+    },
+    {
+      "line": [
+        "CH",
+        "*",
+        "*"
+      ],
+      "pays": 2
+    }
+  ]
+}

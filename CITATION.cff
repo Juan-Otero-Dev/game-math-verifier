@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Game math verifier"
+abstract: "Checks a slot game against its par sheet with exact math, a seeded simulation and NIST randomness tests."
+authors:
+  - family-names: Otero
+    given-names: Juan
+    orcid: "https://orcid.org/0009-0006-9361-2496"
+license: MIT
+repository-code: "https://github.com/Juan-Otero-Dev/game-math-verifier"

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game math verifier report</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid #ddd; }
+  .pass { color: #0a6b2d; font-weight: 600; }
+  .fail { color: #a3140f; font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+<h1>Game math verifier report</h1>
+<p>Each game is checked four ways: its exact math, a seeded simulation, the symbol mix on every reel and the random
+numbers behind the spins. A test fails when its p-value is under 0.01, the level NIST SP 800-22 uses.</p>
+</header>
+<main>
+<section>
+<h2>Sample Sevens, fair build</h2>
+<p class="pass">Pass. The device behaves the way its par sheet says it will.</p>
+<table>
+<caption>Checks for Sample Sevens, fair build, seed 2026</caption>
+<thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Detail</th></tr></thead>
+<tbody>
+<tr><th scope="row">Return to player matches the par sheet</th><td class="pass">Pass</td><td>The par sheet promises 94.59%. 1,000,000 spins returned 94.45%, with a 99% band of 93.52% to 95.39%.</td></tr>
+<tr><th scope="row">Reel 1 symbols match the par sheet</th><td class="pass">Pass</td><td>p = 0.6628. The biggest gap is BL: 562,075 seen, 562,500 expected from the par sheet.</td></tr>
+<tr><th scope="row">Reel 2 symbols match the par sheet</th><td class="pass">Pass</td><td>p = 0.5484. The biggest gap is CH: 187,957 seen, 187,500 expected from the par sheet.</td></tr>
+<tr><th scope="row">Reel 3 symbols match the par sheet</th><td class="pass">Pass</td><td>p = 0.9445. The biggest gap is BAR: 125,196 seen, 125,000 expected from the par sheet.</td></tr>
+<tr><th scope="row">Random bits pass the NIST frequency test</th><td class="pass">Pass</td><td>p = 0.5809 on 1,000,000 bits.</td></tr>
+<tr><th scope="row">Random bits pass the NIST runs test</th><td class="pass">Pass</td><td>p = 0.9169 on 1,000,000 bits.</td></tr>
+</tbody>
+</table>
+<p>Par sheet math: return to player 94.5923%, hit rate 28.32%, standard deviation of one spin
+3.69 credits.</p>
+</section>
+<section>
+<h2>Sample Sevens, flawed build</h2>
+<p class="fail">Fail. The device does not match its par sheet; see the failed rows below.</p>
+<table>
+<caption>Checks for Sample Sevens, flawed build, seed 2026</caption>
+<thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Detail</th></tr></thead>
+<tbody>
+<tr><th scope="row">Return to player matches the par sheet</th><td class="fail">Fail</td><td>The par sheet promises 94.59%. 1,000,000 spins returned 85.40%, with a 99% band of 84.47% to 86.32%.</td></tr>
+<tr><th scope="row">Reel 1 symbols match the par sheet</th><td class="fail">Fail</td><td>p &lt; 0.0001. The biggest gap is CH: 250,261 seen, 281,250 expected from the par sheet.</td></tr>
+<tr><th scope="row">Reel 2 symbols match the par sheet</th><td class="pass">Pass</td><td>p = 0.5484. The biggest gap is CH: 187,957 seen, 187,500 expected from the par sheet.</td></tr>
+<tr><th scope="row">Reel 3 symbols match the par sheet</th><td class="pass">Pass</td><td>p = 0.9445. The biggest gap is BAR: 125,196 seen, 125,000 expected from the par sheet.</td></tr>
+<tr><th scope="row">Random bits pass the NIST frequency test</th><td class="pass">Pass</td><td>p = 0.5809 on 1,000,000 bits.</td></tr>
+<tr><th scope="row">Random bits pass the NIST runs test</th><td class="pass">Pass</td><td>p = 0.9169 on 1,000,000 bits.</td></tr>
+</tbody>
+</table>
+<p>Par sheet math: return to player 94.5923%, hit rate 28.32%, standard deviation of one spin
+3.69 credits.</p>
+</section>
+</main>
+<footer><p>A portfolio project, not a certified lab tool. Every game here is invented.</p></footer>
+</body>
+</html>

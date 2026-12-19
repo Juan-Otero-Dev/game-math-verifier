@@ -1,5 +1,7 @@
 # Game math verifier
 
+Checks that a slot machine pays back what its par sheet promises, and points at the reel when it doesn't.
+
 A slot machine makes a promise before anyone pulls the handle. Its par sheet says that over the long run it pays back a
 set share of every dollar, and the reels inside the cabinet are supposed to be the exact reels that promise was
 worked out from. This project checks that promise the way a test lab would. It counts the math exactly, plays the

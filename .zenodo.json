@@ -1,0 +1,35 @@
+{
+  "title": "Game math verifier",
+  "upload_type": "software",
+  "description": "<p>A slot machine makes a promise before anyone pulls the handle. Its par sheet says that over the long run it pays back a set share of every dollar. One swapped symbol is enough to break that promise and nobody at the machine can see it. Game math verifier counts the exact return, plays the game a million times, checks every reel against the paperwork and runs two NIST randomness tests on the numbers behind the spins. When a reel does not match, the report names the reel. Every run is seeded, therefore anyone can repeat it and get the same spins. The two sample games are invented and this is a portfolio project, not a certified lab tool. A promise about money deserves a check that a stranger can run.</p>",
+  "creators": [
+    {
+      "name": "Otero, Juan",
+      "orcid": "0009-0006-9361-2496"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "slot machine",
+    "par sheet",
+    "return to player",
+    "Monte Carlo simulation",
+    "chi-square test",
+    "randomness testing",
+    "NIST SP 800-22",
+    "verification"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Juan-Otero-Dev/game-math-verifier/tree/v1.0.0",
+      "resource_type": "software"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.6028/NIST.SP.800-22r1a"
+    }
+  ]
+}
